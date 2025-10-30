@@ -6,19 +6,19 @@ function App() {
   const [sobrenome, setSobrenome] = useState("");
   const [cidade, setCidade] = useState("");
 
-  // Função para normalizar o texto
+  // Função de normalização opcional
   const normalizar = (texto) => {
     if (!texto) return "";
     const t = texto.trim().replace(/\s+/g, " ");
     return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
   };
 
-  // Monta a saída combinada
+  // Saída combinada formatada
   const saida = `${nome ? normalizar(nome) : " "} | ${sobrenome ? normalizar(sobrenome) : " "} | ${
     cidade ? normalizar(cidade) : " "
   }`;
 
-  // Função para limpar os campos
+  // Função de limpeza
   const limpar = () => {
     setNome("");
     setSobrenome("");
@@ -27,7 +27,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>Combinar Strings</h1>
+      <h1>3 Strings → 1 Campo de Saída</h1>
 
       <div className="inputs">
         <label>

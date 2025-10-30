@@ -1,13 +1,13 @@
-html,body, #root {
- height: 100%;
+html, body, #root {
+  height: 100%;
   margin: 0 auto;
   padding: 0;
 }
 .container {
   max-width: 400px;
-  margin: 40px auto;
-  text-align: center;
+  margin: 50px auto;
   font-family: Arial, sans-serif;
+  text-align: center;
 }
 
 .inputs {
@@ -26,8 +26,8 @@ label {
 
 input[type="text"] {
   padding: 8px;
+  border: 1px solid #ccc;
   border-radius: 5px;
-  border: 1px solid #aaa;
 }
 
 .saida {
